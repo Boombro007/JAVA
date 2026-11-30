@@ -4,7 +4,7 @@ public class OddSqaureInput {
         FileWriter fw = new FileWriter("SqaureNum.txt");
         for(int i=1;i<=10;i++){
             if(i%2 != 0){
-                fw.write(i*i);
+                fw.write(""+i*i+" ");
             }
         }       
         fw.close();
